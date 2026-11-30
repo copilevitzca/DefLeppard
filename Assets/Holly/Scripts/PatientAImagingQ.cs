@@ -19,6 +19,8 @@ public class PatientAImagingQ : MonoBehaviour
     [SerializeField]
     private ToggleGroup myToggleGroup;
 
+    public Button confirmButton;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
