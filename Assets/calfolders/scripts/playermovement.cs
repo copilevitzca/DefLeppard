@@ -12,17 +12,31 @@ public class playermovement : MonoBehaviour
     }
 
     // Update is called once per frame
+    public float speed = 70.0f;
     void Update()
     {
         if (Input.GetKey(KeyCode.RightArrow))
         {
             Debug.Log("Right Arrow Pressed");
+            transform.Translate(new Vector3(-speed * Time.deltaTime,0,0));
         }
 
-        else if (Input.GetKey(KeyCode.LeftArrow))
+        if (Input.GetKey(KeyCode.LeftArrow))
         {
             Debug.Log("Left Arrow Pressed"); 
+            transform.Translate(new Vector3(speed * Time.deltaTime,0,0));
         }
+        if (Input.GetKey(KeyCode.DownArrow))
+        { 
+            Debug.Log("Down Arrow Pressed");
+            transform.Translate(new Vector3(speed * Time.deltaTime,0,1)); 
+        }
+        if(Input.GetKey(KeyCode.UpArrow)) 
+        { 
+            Debug.Log("Up Arrow Pressed");
+            transform.Translate(new Vector3(speed * Time.deltaTime,0,-1)); 
+        } 
+
 
     }
 }

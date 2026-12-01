@@ -1,0 +1,86 @@
+# MTL file - created by a modified js OBJExporter
+
+newmtl PlasticaNera
+Tr 0.0000
+illum 1
+Pr 0.6000000238418579
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0 0 0
+Ke 0 0 0
+
+newmtl Cromo
+Tr 0.0000
+illum 1
+Pm 1
+Pr 0.30000001192092896
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.7307933067884606 0.7307933067884606 0.7307933067884606
+Ke 0 0 0
+
+newmtl GreenPlastic
+Tr 0.0000
+illum 1
+Pr 0.5
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.12126928124779907 0.40734225960842735 0.31267534884970044
+Ke 0 0 0
+
+newmtl CeilingFrame
+Tr 0.0000
+illum 1
+Pr 0.5
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.172554504128692 0.172554525163814 0.17255460930427485
+Ke 0 0 0
+
+newmtl Wall
+Tr 0.0000
+illum 1
+Pr 0.5
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9063331894136457 0.9063331894136457 0.9063331894136457
+Ke 0 0 0
+norm normalMap5.png
+
+newmtl Material.001
+Tr 0.0000
+illum 1
+Pr 0.5
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.172554504128692 0.172554525163814 0.17255460930427485
+Ke 0 0 0
+norm normalMap6.png
+
+newmtl material_2
+Tr 0.0000
+illum 1
+Pr 0.6000000238418579
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.1725719553325179 0.1725719553325179 0.1725719553325179
+Ke 0 0 0
+norm normalMap7.png
+
+newmtl Material.002
+Tr 0.0000
+illum 1
+Pm 1
+Pr 0.5
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.6407082719265761 0.6407082719265761 0.6407082719265761
+Ke 0 0 0
