@@ -24,7 +24,10 @@ public class PatientAImagingQ : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        
+        if (confirmButton != null)
+        {
+            confirmButton.onClick.AddListener(OnConfirmClick); 
+        }
     }
 
     // Update is called once per frame
@@ -37,6 +40,12 @@ public class PatientAImagingQ : MonoBehaviour
     {
         Toggle selectedToggle = myToggleGroup.ActiveToggles().FirstOrDefault();
         userResponse = selectedToggle.gameObject;
+
+        if (selectedToggle == null)
+        {
+            Debug.LogWarning("No toggle selected!");
+            return; 
+        }
 
         if (userResponse == correctResponse)
         {

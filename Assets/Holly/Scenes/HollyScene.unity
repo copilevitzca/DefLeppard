@@ -1034,6 +1034,7 @@ GameObject:
   - component: {fileID: 193278163}
   - component: {fileID: 193278162}
   - component: {fileID: 193278161}
+  - component: {fileID: 193278164}
   m_Layer: 5
   m_Name: SubmitButton
   m_TagString: Untagged
@@ -1117,18 +1118,6 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
-      - m_Target: {fileID: 1694919040}
-        m_TargetAssemblyTypeName: PatientAImagingQ, Assembly-CSharp
-        m_MethodName: OnConfirmClick
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 1
-        m_CallState: 2
 --- !u!114 &193278162
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1167,6 +1156,35 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 193278159}
   m_CullTransparentMesh: 1
+--- !u!114 &193278164
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 193278159}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0b148fe25e99eb48b9724523833bab1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.EventSystems.EventTrigger
+  m_Delegates:
+  - eventID: 4
+    callback:
+      m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 1694919040}
+          m_TargetAssemblyTypeName: PatientAImagingQ, Assembly-CSharp
+          m_MethodName: OnConfirmClick
+          m_Mode: 1
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
 --- !u!1 &193478088
 GameObject:
   m_ObjectHideFlags: 0
@@ -2475,8 +2493,6 @@ Transform:
   m_Children:
   - {fileID: 22003437}
   - {fileID: 1694919037}
-  - {fileID: 1779897224}
-  - {fileID: 1108281832}
   m_Father: {fileID: 957243208}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &445713942
@@ -5339,7 +5355,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &1108281832
 RectTransform:
   m_ObjectHideFlags: 0
@@ -5348,18 +5364,18 @@ RectTransform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1108281831}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: -4039.7366}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 524424197}
   - {fileID: 654642780}
-  m_Father: {fileID: 435580440}
+  m_Father: {fileID: 1694919037}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 92.72308, y: 540}
-  m_SizeDelta: {x: 1920, y: 1080}
+  m_AnchoredPosition: {x: -0.000061035156, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1108281833
 MonoBehaviour:
@@ -7698,6 +7714,8 @@ RectTransform:
   - {fileID: 723326251}
   - {fileID: 419584829}
   - {fileID: 1943717999}
+  - {fileID: 1779897224}
+  - {fileID: 1108281832}
   m_Father: {fileID: 435580440}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -7854,7 +7872,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &1779897224
 RectTransform:
   m_ObjectHideFlags: 0
@@ -7863,18 +7881,18 @@ RectTransform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1779897223}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: -4039.7366}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 445713943}
   - {fileID: 797353998}
-  m_Father: {fileID: 435580440}
+  m_Father: {fileID: 1694919037}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 92.72308, y: 540}
-  m_SizeDelta: {x: 1920, y: 1080}
+  m_AnchoredPosition: {x: -0.000061035156, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1779897225
 MonoBehaviour:
@@ -8597,14 +8615,12 @@ MonoBehaviour:
   m_GameObject: {fileID: 1938383165}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5a084eb5eea8d5940aeffccaddf53245, type: 3}
+  m_Script: {fileID: 11500000, guid: 3e6afad848d7c984e855e681c267ecb3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CharacterSelection
-  characters:
-  - {fileID: 761788034}
-  - {fileID: 1226347551}
-  - {fileID: 83375702}
-  selectedCharacter: 0
+  characters: []
+  nextButton: {fileID: 0}
+  previousButton: {fileID: 0}
 --- !u!114 &1938383168
 MonoBehaviour:
   m_ObjectHideFlags: 0
