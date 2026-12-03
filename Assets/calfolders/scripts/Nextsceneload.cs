@@ -19,10 +19,10 @@ public class Nextsceneload : MonoBehaviour
 
     private void OnTriggerEnter(Collider other)
     {
-        if (other.tag == "scene1exit")
+        if (other.tag == "sceneexit")
         {
-            SceneManager.LoadScene(1);
-            //Debug.Log(SceneManager.GetActiveScene().name);
+            SceneManager.LoadScene("CalScene2");
+            Debug.Log(SceneManager.GetActiveScene().name);
         }
 
     }

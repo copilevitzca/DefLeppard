@@ -6,6 +6,7 @@ TagManager:
   tags:
   - scene1exit
   - AboveMapView
+  - sceneexit
   layers:
   - Default
   - TransparentFX
