@@ -10,6 +10,7 @@ public class DialogueController : MonoBehaviour
     public string[] Sentences;
     private int Index = 0;
     public float DialogueSpeed;
+    private bool startDialogue = true;
 
     void Start()
     {
@@ -20,18 +21,18 @@ public class DialogueController : MonoBehaviour
     void Update()
     {
         if (Input.GetKeyDown(KeyCode.Space))
+        { 
+            if (startDialogue)
         {
+            startDialogue = false;
+            //NextSentence();
+        }
+
+        else 
+        {
+            Debug.Log("Space Pressed Not Start");
             NextSentence();
         }
-    }
-
-    void NextSentence()
-    {
-        if(Index <= Sentences.Length -1)
-        {
-            DialogueText.text = "";
-            StartCoroutine(WriteSentence());
-            Index++;
         }
     }
     
@@ -42,7 +43,23 @@ public class DialogueController : MonoBehaviour
             DialogueText.text += Character;
             yield return new WaitForSeconds(DialogueSpeed);
         }
-        //Index++;
+        Index++;
     }
 
-}
+    void NextSentence()
+    {
+        if(Index <= Sentences.Length -1)
+        {
+            DialogueText.text = "";
+            StartCoroutine(WriteSentence());
+        }
+        else 
+        {
+            DialogueText.text = "";
+            Index = 0;
+            startDialogue = true;  
+        }   
+    }
+
+    }
+
