@@ -21,7 +21,7 @@ public class NewMonoBehaviourScript : MonoBehaviour
     {
         if(Input.GetKeyDown(KeyCode.Space))
         {
-
+            NextSentence();
         }
     }
 
@@ -34,6 +34,7 @@ public class NewMonoBehaviourScript : MonoBehaviour
 
         }
     }
+
     IEnumerator WriteSentence()
     {
         foreach(char Character in Sentences[Index].ToCharArray())
@@ -41,6 +42,8 @@ public class NewMonoBehaviourScript : MonoBehaviour
             DialogueText.text += Character; 
             yield return new WaitForSeconds(DialogueSpeed);
         }
+        Index++;
+        
         
     }
 }
