@@ -22,7 +22,7 @@ public class Nextsceneload : MonoBehaviour
         if (other.tag == "sceneexit")
         {
             SceneManager.LoadScene("CalScene2");
-            Debug.Log(SceneManager.GetActiveScene().name);
+            //Debug.Log(SceneManager.GetActiveScene().name);
         }
 
     }
