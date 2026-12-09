@@ -1,24 +1,22 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using UnityEngine.UI;
+using System.Collections;
+using System.Collections.Generic; 
+
+
 public class ManageSceneLoad : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    public void LoadScene(string sceneName)
     {
-        
+        SceneManager.LoadScene(sceneName);
     }
 
-    // Update is called once per frame
-    void Update()
-    {
-        
-    }
+    //public void OnClickButtonLoadSceneByName(string name)
+    //{
+       //SceneManager.LoadScene("CalScene");
 
-    public void OnClickButtonLoadSceneByName(string name)
-    {
-       SceneManager.LoadScene("CalScene");
-
-    }
+    //}
 
 
 
