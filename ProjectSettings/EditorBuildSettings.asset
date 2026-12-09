@@ -21,6 +21,9 @@ EditorBuildSettings:
     path: Assets/Scenes/PrePharmacyRoom.unity
     guid: bba142574b2bc824283e7489dbf7885e
   - enabled: 1
+    path: Assets/Scenes/PrePharma.unity
+    guid: 3f1ac650e2633a74199411de28255dcc
+  - enabled: 1
     path: Assets/Scenes/LilyPharmacyScene.unity
     guid: 3c8f44f382abe7c47876f1bccd864c3e
   - enabled: 1

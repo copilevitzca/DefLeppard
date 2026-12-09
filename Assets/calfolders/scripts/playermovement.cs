@@ -5,6 +5,8 @@ using UnityEngine;
 
 public class playermovement : MonoBehaviour
 {
+    [SerializeField]
+    public float speed = 60.0f;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -12,7 +14,7 @@ public class playermovement : MonoBehaviour
     }
 
     // Update is called once per frame
-    public float speed = 70.0f;
+    
     void Update()
     {
         if (Input.GetKey(KeyCode.RightArrow))

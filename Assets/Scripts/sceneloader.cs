@@ -21,7 +21,7 @@ public class sceneloader : MonoBehaviour
     {
         if (other.tag == "sceneexit")
         {
-            SceneManager.LoadScene(4);
+            SceneManager.LoadScene(5);
         }
     }
 }

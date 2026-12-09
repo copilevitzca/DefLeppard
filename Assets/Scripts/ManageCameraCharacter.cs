@@ -10,7 +10,7 @@ public class ManageCameraCharacter : MonoBehaviour
     }
 
     // Update is called once per frame
-    public float speed = 5.0f;
+    public float speed = 10.0f;
     
     void Update()
     {
