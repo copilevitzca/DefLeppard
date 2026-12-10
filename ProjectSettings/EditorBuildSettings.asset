@@ -12,11 +12,26 @@ EditorBuildSettings:
     path: Assets/Scenes/HollyScene.unity
     guid: eabe420c5c60c814b8993b6ba61ba513
   - enabled: 1
-    path: Assets/Scenes/CalScene.unity
+    path: Assets/Scenes/CalScene1_CharABC/CalScene.unity
     guid: da5a37de130b2e240a578a2b54af68d5
   - enabled: 1
-    path: Assets/Scenes/CalScene2.unity
+    path: Assets/Scenes/CalScene1_CharABC/CalScene_CharB.unity
+    guid: 34bd0fa1f5bffba4c85e8e133d684b24
+  - enabled: 1
+    path: Assets/Scenes/CalScene1_CharABC/CalScene_CharC.unity
+    guid: 958084d0cee7b8a41aa3125a1f3c3d58
+  - enabled: 1
+    path: Assets/Scenes/CalScene2_CharABC]/CalScene2.unity
     guid: a42d642a558ed4148ae047599382ac3f
+  - enabled: 1
+    path: Assets/Scenes/CalScene2_CharABC]/CalScene2_CharB.unity
+    guid: 09f045edd1a8d2642b0a8288d40a3b40
+  - enabled: 1
+    path: Assets/Scenes/CalScene2_CharABC]/CalScene2_CharC.unity
+    guid: 11fb55aae4a2ca146bcc93e92c665771
+  - enabled: 0
+    path: Assets/Scenes/CalScene2CharB.unity
+    guid: a5c91ff0763a9ca46bd76490eea9e76d
   - enabled: 0
     path: Assets/Scenes/PrePharmacyRoom.unity
     guid: bba142574b2bc824283e7489dbf7885e
@@ -29,6 +44,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Lily_FinalScene.unity
     guid: 3d685cb800dd8474b9e2648cff44dd11
+  - enabled: 0
+    path: Assets/Scenes/CalSceneCharacterB.unity
+    guid: 28b55523049188143895139f4c77ae81
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   m_UseUCBPForAssetBundles: 0

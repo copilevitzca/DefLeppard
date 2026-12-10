@@ -9,6 +9,8 @@ TagManager:
   - sceneexit
   - sceneloader
   - ground
+  - sceneexitB
+  - sceneexitC
   layers:
   - Default
   - TransparentFX
